@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nishigandha Portfolio</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" th:href="@{/css/style.css}" href="/css/style.css" />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body>
+  <header>
+    <h1 class="logo">nisha <span>..</span></h1>
+    <nav class="navbar" id="navLinks">
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <span></span>
+    </nav>
+    <div class="link">
+      <a href="#"><i class="fa-solid fa-heart"></i></a>
+      <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="javascript:void(0);" id="navToggle"><i class="fa-solid fa-bars"></i></a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="Home" id="about">
+    <div class="content">
+      <div class="text">
+        <h4>Hello,</h4>
+        <h1>I'm <span>Nishigandha Khandekar</span></h1>
+        <h3>Java • Spring Boot • React Native | DevOps Learner</h3>
+        <p>
+          I'm a final year Computer Science student at Punyashlok Ahilyadevi Holkar Solapur University,
+          passionate about building backend systems and mobile apps.
+          I’ve worked with Java, Spring Boot, and MySQL, and recently built PathXpert — a mobile app using React Native (Expo).
+          I'm currently exploring DevOps, Docker, and cloud platforms to understand how real-world deployment works.
+          💡 Skills: Java, Spring Boot, MySQL, Git, React Native 🚀
+          Exploring: DevOps, CI/CD, Cloud 📨
+          Open to internships and collaborations!
+        </p>
+        <a href="#" class="btn">Subscribe</a>
+        <div class="link-social">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="image">
+        <img th:src="@{/images/myphoto.png}" src="/images/myphoto.png" alt="my photo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="container" id="skills">
+    <h2>Tech Toolbox Skills</h2>
+    <div class="skills">
+      <span class="skill">HTML5</span>
+      <span class="skill">CSS3 / Tailwind</span>
+      <span class="skill">JavaScript (ES6+)</span>
+      <span class="skill">React JS</span>
+      <span class="skill">React Native & Expo</span>
+      <span class="skill">Node.js & Express</span>
+      <span class="skill">MongoDB</span>
+      <span class="skill">Firebase</span>
+      <span class="skill">Git & GitHub</span>
+      <span class="skill">Linux</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="container" id="projects">
+    <h2>Recent Projects</h2>
+
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1508387027470-5f3da7ed1521?auto=format&fit=crop&w=600&q=80" alt="PathXpert App" />
+      <h3>PathXpert</h3>
+      <p>AI-powered traffic analysis app to predict congestion & recommend routes.</p>
+      <div class="tags">
+        <span class="tag">React Native</span>
+        <span class="tag">Expo</span>
+        <span class="tag">Firebase</span>
+      </div>
+      <a href="https://github.com/nishigandhakhandekar/pathxpert" class="btn" target="_blank">View Code</a>
+    </div>
+
+    <div class="project">
+      <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="SmartMart" />
+      <h3>Local SmartMart</h3>
+      <p>AI assistant that finds nearby deals and products from local shops.</p>
+      <div class="tags">
+        <span class="tag">Node.js</span>
+        <span class="tag">MongoDB</span>
+      </div>
+      <a href="https://github.com/nishigandhakhandekar/localsmartmart" class="btn" target="_blank">View Code</a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="container" id="contact">
+    <h2>Let’s build something together</h2>
+    <form id="contactForm" action="/submitForm" method="post">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <textarea name="message" placeholder="Say hi..."></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Nishigandha Khandekar — Crafted with ❤️
+  </footer>
+
+  <!-- Toast Message -->
+  <div id="toast" class="toast" style="display: none;">
+    <span>Your message was sent successfully!</span>
+    <button id="closeToast" class="close-toast-btn">✖</button>
+  </div>
+
+  <!-- JS File -->
+  <script th:src="@{/js/script.js}" src="/js/script.js"></script>
+</body>
+</html>
